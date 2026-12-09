@@ -4,9 +4,9 @@
 
 <!-- 打字机效果：assets/ 下的动画 SVG，暗色、亮色主题各一张 -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swim233/swim233/main/assets/typing-periwinkle-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/swim233/swim233/main/assets/typing-periwinkle-light.svg" />
-  <img alt="Go / TypeScript / Vue / React · Arch Linux &amp; Neovim · 今天也有在好好摸鱼哦 · Full Stack Overflow！ · sudo pacman -Syyuu... · JUST RM -RF /* · 这是什么，reboot？点一下... · 这是什么，猪咪觉？睡一下zzz... · 这是什么，女装？穿一下" src="https://raw.githubusercontent.com/swim233/swim233/main/assets/typing-periwinkle-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/swim233/swim233/main/assets/typing-glacier-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/swim233/swim233/main/assets/typing-glacier-light.svg" />
+  <img alt="Go / TypeScript / Vue / React · Arch Linux &amp; Neovim · 今天也有在好好摸鱼哦 · Full Stack Overflow！ · sudo pacman -Syyuu... · JUST RM -RF /* · 这是什么，reboot？点一下... · 这是什么，猪咪觉？睡一下zzz... · 这是什么，女装？穿一下" src="https://raw.githubusercontent.com/swim233/swim233/main/assets/typing-glacier-dark.svg" />
 </picture>
 
 <!-- TG 胶囊按钮：assets/ 下的动画 SVG -->
